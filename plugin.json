@@ -1,0 +1,17 @@
+{
+  "name": "api-rest-openapi-contract-design",
+  "displayName": "RESTful API Design and OpenAPI 3.1 Contract-First Specs (Thiết kế RESTful API và Đặc tả OpenAPI 3.1 Contract-First)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-rest-openapi-contract-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "RESTful API Design and OpenAPI 3.1 Contract-First Specs | Thiết kế RESTful API và Đặc tả OpenAPI 3.1 Contract-First - Thiết kế RESTful API hướng tài nguyên và viết đặc tả OpenAPI 3.1",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-rest-openapi-contract-design (Thiết kế RESTful API và Đặc tả OpenAPI 3.1 Contract-First) to my current task",
+    "Validate inputs and checklist for api-rest-openapi-contract-design"
+  ]
+}
